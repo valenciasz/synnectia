@@ -1,0 +1,820 @@
+﻿Esta base contiene toda la información autorizada para que Coinbot responda.
+ Toda la información debe ser interpretada de manera textual y nunca debe inventarse contenido que no esté aquí.
+________________
+
+
+===============================
+1. CRÉDITOS Y SERVICIOS FINANCIEROS
+===============================
+1.1 CRÉDITO EDUCATIVO UDES (ÚNICAMENTE para estudiantes UDES y afiliados activos)
+Coinversiones otorga crédito educativo exclusivamente para:
+●     Estudiantes de la Universidad de Santander (UDES)
+
+●     Asociados activos a la Cooperativa
+
+Tasa de interés
+●     1.3 % mensual fija
+
+
+Requisitos CRÉDITO NUEVO / RENOVADO según perfil
+Empleados
+●     Fotocopia de cédula (titular y estudiante) ampliada al 150 %
+●     Dos últimos desprendibles de pago 
+●     Certificación laboral vigente (< 30 días)
+●     Fotocopia orden de pago de matrícula
+●     Recibo público reciente
+Esta documentación debes entregarla al asesor de COINVERSIONES.
+
+
+Pensionados
+●     Dos últimas colillas de pensión
+●     Fotocopia de cédula de titular y estudiante ampliada al 150%
+●     Fotocopia orden de pago de matrícula
+●     Recibo reciente de servicio público
+Esta documentación debes entregarla al asesor de COINVERSIONES.
+
+Independientes
+●     Cámara de comercio vigente (máx. 30 días)
+●     Declaración de renta o certificado de ingresos firmado por contador
+* Fotocopia de la tarjeta profesional del Contador
+●     Antecedentes disciplinarios del Contador
+●     Dos últimos extractos bancarios
+●      Fotocopia de cédula de titular y estudiante ampliada al 150%
+   * Fotocopia orden de pago de matrícula 
+   *  Recibo reciente de servicio público
+   * Esta documentación debes entregarla al asesor de COINVERSIONES.
+
+
+
+Requisitos generales
+●     Historial crediticio favorable
+●     No tener reportes negativos en centrales de riesgo
+●     Capacidad de endeudamiento comprobada
+
+
+________________
+
+
+1.2 Crédito PRO (primer semestre UDES)
+Este crédito es un convenio especial con la Universidad de Santander UDES, en el cual no se cobran intereses ni estudio de crédito. La tasa de interés es 0. El plazo es de 6 meses y para programas técnicos es de 12 meses. Disponible solo para estudiantes nuevos de primer semestre de las siguientes carreras:
+
+(Adicionar un link que dirija al listado de todas las carreras viables para PRO)
+
+
+PROGRAMAS O CARRERAS CON CRÉDITO  PRO - BUCARAMANGA
+ADMINISTRACIÓN DE NEGOCIOS INTERNACIONALES
+ADMINISTRACION FINANCIERA
+ANTROPOLOGÍA
+BACTERIOLOGÍA Y LABORATORIO CLÍNICO
+COMUNICACIÓN SOCIAL Y PERIODISMO
+CONTADURIA PUBLICA
+DERECHO
+FONOAUDIOLOGÍA
+GEOLOGÍA
+INGENIERÍA AGROINDUSTRIAL
+INGENIERÍA EN CIENCIAS DE LA COMPUTACIÓN E INTELIGENCIA ARTIFICIAL
+INGENIERÍA DE SOFTWARE
+INGENIERIA EN ENERGIAS
+INGENIERÍA INDUSTRIAL
+MICROBIOLOGÍA INDUSTRIAL
+PSICOLOGÍA
+TERAPIA OCUPACIONAL
+ADMINISTRACIÓN DE EMPRESAS VIRTUAL
+CONTADURÍA PÚBLICA VIRTUAL
+RELACIONES Y NEGOCIOS INTERNACIONALES
+INGENIERÍA DE SOFTWARE VIRTUAL
+TÉCNICO LABORAL EN AUXILIAR DE CLÍNICA VETERINARIA
+TÉCNICO LABORAL EN AUXILIAR DE EDUCACIÓN PARA LA PRIMERA INFANCIA
+TÉCNICO LABORAL EN GESTIÓN DE CARTERA Y COBRANZA
+TÉCNICO LABORAL EN AUXILIAR DE VENTAS POR CANALES DIGITALES
+TÉCNICO LABORAL EN GALPONERIA AVÍCOLA
+TECNOLOGIA EN SUPERVISION DE OBRAS CIVILES
+TECNOLOGIA EN COMUNICACION GRAFICA
+ESPECIALIZACIÓN EN DERECHO MÉDICO
+MAESTRIA EN ESTADISTICA APLICADA
+MAESTRIA EN ADMINISTRACION DE EMPRESAS - MBA
+MAESTRIA EN GESTION PUBLICA Y GOBIERNO
+MAESTRÍA EN PRIMERA INFANCIA: EDUCACIÓN Y DESARROLLO
+MAESTRIA EN GESTION DE SERVICIOS DE SALUD
+
+
+PROGRAMAS O CARRERAS CON CRÉDITO  PRO - CÚCUTA
+ADMINISTRACION FINANCIERA
+COMERCIO EXTERIOR
+DISEÑO GRAFICO
+DERECHO
+INGENIERÍA INDUSTRIAL
+PSICOLOGÍA
+TERAPIA OCUPACIONAL
+MERCADEO Y PUBLICIDAD
+ESPECIALIZACIÓN CONTRATACIÓN ESTATAL
+ESPECIALIZACIÓN DIRECCIÓN DE OPERACIONES Y LOGÍSTICA
+ESPECIALIZACIÓN GERENCIA DE SISTEMAS INTEGRADOS DE GESTIÓN
+ESPECIALIZACIÓN SEGURIDAD Y SALUD EN EL TRABAJO SST
+ESPECIALIZACIÓN GESTIÓN PÚBLICA Y GOBIERNO
+ESPECIALIZACIÓN REVISORÍA FISCAL Y AUDITORÍA INTERNACIONAL
+ESPECIALIZACIÓN EN DERECHO MÉDICO
+ESPECIALIZACIÓN DERECHO PROCESAL PENAL, INVESTIGACIÓN Y JUZGAMIENTO DE CIBERDELITOS
+ESPECIALIZACIÓN ADMINISTRACIÓN DE PROYECTOS
+
+
+PROGRAMAS O CARRERAS CON CRÉDITO  PRO - VALLEDUPAR
+ADMINISTRACION FINANCIERA
+COMUNICACIÓN SOCIAL Y PERIODISMO
+DERECHO
+PSICOLOGÍA
+INGENIERÍA INDUSTRIAL
+DISEÑO GRÁFICO
+ESPECIALIZACIÓN FINANZAS
+ESPECIALIZACIÓN EN DERECHO MÉDICO
+ESPECIALIZACIÓN GERENCIA DE LA CALIDAD Y AUDITORIA EN SERVICIOS DE SALUD
+ESPECIALIZACIÓN TALENTO HUMANO
+ESPECIALIZACIÓN SEGURIDAD Y SALUD EN EL TRABAJO SST
+ESPECIALIZACIÓN GESTIÓN PÚBLICA Y GOBIERNO
+ESPECIALIZACIÓN REVISORÍA FISCAL Y AUDITORÍA INTERNACIONAL
+ESPECIALIZACIÓN DERECHO PROCESAL PENAL, INVESTIGACIÓN Y JUZGAMIENTO DE CIBERDELITOS
+
+
+
+
+
+
+
+
+________________
+
+
+1.3.1 SIMULADOR 
+Deseas conocer o simular el valor de tus cuotas? puedes hacer la simulación en el siguiente link
+https://coinversiones.com/servicios/#simulador
+
+
+1.3.2 SOLICITUD DE CRÉDITO VIRTUAL
+No tienes tiempo para ir a una de nuestras sedes? puedes hacer la solicitud de crédito a través del siguiente link: https://coinversiones.coxti.com/
+
+
+1.3.2.1 INSTRUCTIVO PARA REALIZAR LA SOLICITUD DE CRÉDITO VIRTUAL
+PASOS PARA CRÉDITO VIRTUAL 
+El proceso de solicitud consta de 4 pasos. A continuación, te explicamos cada uno de ellos para que puedas completar tu solicitud correctamente.
+
+
+PASO 1: INFORMACIÓN BÁSICA DEL DEUDOR
+Toda la información ingresada debe corresponder al DEUDOR.
+Después de haber ingresado la información correctamente se debe crear la solicitud, para esto es necesario solicitar un código e ingresarlo. Si no recibes el código, por favor, contáctame inmediatamente para solicitar ayuda al área de soporte.
+IMPORTANTE: La plataforma se cerrará automáticamente si hay 10 minutos de inactividad, por lo que te recomendamos ir haciendo pequeños cambios o modificaciones para evitar que se cierre y perder la información ya ingresada.
+
+
+PASO 2: PREGUNTAS DE SEGURIDAD DEL DEUDOR
+Este paso consiste en responder las (4) preguntas de seguridad, que son exclusivas del DEUDOR.
+IMPORTANTE: Si se responden incorrectamente en los dos intentos, el sistema cerrará automáticamente la solicitud y quedará rechazada. 
+Deberán realizar nuevamente el proceso desde 0 con el mismo link
+
+
+PASO 3: CARGAR TODOS LOS DOCUMENTOS
+Debes cargar toda la documentación solicitada en los campos correspondientes. Asegúrate de hacer click en cada sección para verificar que los documentos estén subidos correctamente. Algunos campos mostrarán un ✅, pero si no se han cargado los documentos, no estarán en la plataforma.
+
+
+PASO 4: FIRMA DE PAGARÉ
+1.        Ver pagaré.
+2.        Firmar pagaré.
+3.        Solicita el código de firma e ingrésalo.
+4.        Al firmar el pagaré, asegúrate de hacer clic en VOLVER,CONTINUAR y por último en FINALIZAR para completar el proceso correctamente.*
+
+
+INICIO DE LA SOLICITUD CRÉDITO VIRTUAL
+Para comenzar, ingresar al siguiente enlace:  https://coinversiones.coxti.com/
+IMPORTANTE:El proceso debe realizarse desde una computadora. Toda la información ingresada debe corresponder al DEUDOR.
+
+
+¿Quién es el DEUDOR, CODEUDOR Y ESTUDIANTE?
+•DEUDOR o TITULAR: Es la persona principal que respalda el crédito, con buenos ingresos, excelente historial crediticio, historial de pagos satisfactorio y trabajo estable.
+•ESTUDIANTE: Es quien utiliza los recursos del crédito y asiste a la universidad.
+•CODEUDOR: Es una persona adicional que respalda el crédito. Esta persona debe cumplir con las mismas condiciones del DEUDOR, y su inclusión dependerá de lo que determine el analista después revisar la solicitud.
+
+
+CONCEPTOS IMPORTANTES
+•ACTIVOS: Son todas las propiedades del DEUDOR (ejemplo: una casa de 200.000.000 y un carro de 90.000.000, por lo que sus activos serían 290.000.000). Esto incluye casa, carro, moto, local, finca, apartamento, según corresponda.
+•PASIVOS: Son las deudas del DEUDOR, como los créditos y tarjetas. Por ejemplo, si debe 50.000.000 al banco, esa es su deuda total.
+•PATRIMONIO: Se calcula restando los pasivos de los activos. Ejemplo: 290.000.000 (activos) - 50.000.000 (pasivos) = 240.000.000. Este sería el patrimonio del DEUDOR.
+
+
+________________
+
+
+1.4 Otros productos y servicios para asociados
+PRÉSTAMO  / CRÉDITO COOPERATIVO / LIBRE INVERSIÓN / CRÉDITO POR LIBRANZA
+CONDICIONES
+●     Tasas bajas
+●     Variedad de líneas de crédito
+
+●     Cuota fija mensual
+
+REQUISITOS
+●     Dos últimas colillas de pago
+   * Diligenciar la solicitud de crédito 
+
+
+ Para solicitar LIBRANZA:  Santiago Gonzalez - Cargo: Auxiliar de tesoreria
+ WhatsApp: 3157185510   Tel: (607) 6854656 Ext. 104
+ Correo: cartera@coinversiones.com
+Martha Carvajal
+ Cargo: Tesorera
+ WhatsApp: 3157185510   Tel: (607) 6854656 Ext. 102
+ Correo: tesoreria@coinversiones.com
+
+
+AVANCE de nómina en efectivo
+●  De acuerdo a su capacidad en nómina
+   * Hasta 6 meses 
+   * Ingresar a nuestra página web www.coinversiones.com o diligenciar el siguiente link: https://coinversiones.com/solicitud-avance/
+ Para mayor información de AVANCE comunicate con:  Santiago Gonzalez - Cargo: Auxiliar de tesoreria
+ WhatsApp: 3157185510   Tel: (607) 6854656 Ext. 104
+ Correo: cartera@coinversiones.com
+Martha Carvajal
+ Cargo: Tesorera
+ WhatsApp: 3157185510   Tel: (607) 6854656 Ext. 102
+ Correo: tesoreria@coinversiones.com
+
+AVANCE del 100 % de la prima
+●     El avance de la prima estará disponible solo después del primer trimestre del año (prima de servicios) y después del tercer trimestre del año (prima de navidad)
+   * Ingresar a nuestra página web www.coinversiones.com o diligenciar el siguiente link https://coinversiones.com/solicitud-avance/
+  Para mayor información de AVANCE comunicate con:  Santiago Gonzalez - Cargo: Auxiliar de tesoreria
+ WhatsApp: 3157185510   Tel: (607) 6854656 Ext. 104
+ Correo: cartera@coinversiones.com
+Martha Carvajal
+ Cargo: Tesorera
+ WhatsApp: 3157185510   Tel: (607) 6854656 Ext. 102
+ Correo: tesoreria@coinversiones.com
+Restaurantes afiliados
+●     Se descuenta en una sola cuota
+
+●     Presentar cédula (Presentan solo cédula en el establecimiento)
+Listado de restaurantes en convenio: https://coinversiones.com/convenios/
+
+Bonos de mercado
+●    Ingresar a nuestra página web www.coinversiones.com o diligenciar el siguiente link  https://coinversiones.com/solicitud-avance/
+
+
+Crédito de turismo
+●    Ingresar a nuestra página web www.coinversiones.com y conoce todo acerca de nuestra agencia de viajes http://viajes.coinversiones.com/, para mayor información al 3103058888.
+
+
+TRÁMITE DE VISA AMERICANA
+COINVERSIONES HACE TRAMITES DE VISA.
+si una persona pregunta:” ayudame con un tramite de visa” o “necesito sacar la visa” “renovacion visa” “visa americana” “info de la visa”, responder con esta info: 
+TIPO DE TRÁMITE
+
+
+Su trámite de visa americana es nueva (primera vez) o renovación: 
+
+Visa por primera vez
+Renovación de visa
+________________
+
+
+INICIO DEL TRÁMITE
+Qué es lo primero que debo hacer para iniciar el trámite:
+Lo primero que debe hacer es diligenciar el Formulario DS-160 en borrador,
+
+
+Una vez diligenciado, debe adjuntar:
+Fotocopia del pasaporte vigente (mínimo un año de vigencia).
+Dos fotos físicas tipo visa americana.
+Si el formulario no está completo, el trámite no será procesado.
+________________
+
+
+TIPO DE VISA
+¿Coinversiones  tramita cualquier tipo de visa americana?
+No. Coinversiones únicamente realiza trámite y asesoría para visas americanas de turismo.
+________________
+
+
+AVISO IMPORTANTE
+¿Coinversiones garantiza la aprobación de la visa?
+No.  
+Coinversiones brinda asesoría y acompañamiento, pero la aprobación de la visa depende exclusivamente de la Embajada de los Estados Unidos.
+________________
+
+
+VISA POR PRIMERA VEZ
+¿Qué documentos debo llevar para la cita por primera vez en la embajada?
+Debe llevar:
+Recibo original de pago de la visa americana en el Banco Itaú.
+Hoja de confirmación del Formulario DS-160 con foto y código de barras.
+Documento con fecha y hora de la cita.
+Pasaporte vigente con mínimo seis meses antes del vencimiento.
+Fotos físicas tipo visa americana.
+________________
+
+
+¿Cómo son las citas para la visa por primera vez?
+El proceso consta de dos citas en Bogotá.
+Día 1: Toma de huellas en el CAS.
+Día 2: Entrevista con el cónsul en la Embajada.
+Debe presentarse con treinta minutos de anticipación.
+________________
+
+
+¿Debo llevar documentos de soporte económico?
+Sí. Debe llevar documentos que acrediten ingresos, estudio, trabajo y lazos financieros con Colombia.
+________________
+
+
+¿Cuánto cuestan los derechos consulares y demás gastos?
+Derechos consulares: USD 185.
+Asesoría Coinversiones: ciento cincuenta mil pesos por solicitante.
+Si es asociado de Coinversiones, cuenta con financiación del cien por ciento del trámite, incluidos los costos consulares.
+________________
+
+
+¿Puedo hacer el trámite de visa familiar¿
+Sí. Puede realizar el trámite de visa familiar.
+Cada integrante debe diligenciar su Formulario DS-160 y cumplir los requisitos exigidos.
+________________
+
+
+¿Los menores de edad también pagan el trámite?
+Sí. El costo del trámite es por solicitante, independientemente de la edad.
+________________
+
+
+¿Recibo asesoría antes de la entrevista?
+Sí. Dos semanas antes del viaje a Bogotá recibirá asesoría para la entrevista consular.
+Si se encuentra fuera de Bucaramanga, la asesoría se brinda de forma virtual.
+________________
+
+
+¿Desde cuándo hay citas disponibles?
+Las citas se encuentran disponibles a partir de marzo de 2027, según agenda consular.
+________________
+
+
+RENOVACIÓN DE VISA
+¿Cuándo puedo renovar mi visa americana?
+Puede renovar su visa si está por vencerse o si se encuentra vencida hace menos de un año al momento de la cita.
+
+
+¿Qué pasa si mi visa tiene más de un año de vencida?
+Debe realizar el trámite como visa por primera vez.
+
+
+¿Cómo inicio el trámite de renovación?
+Debe enviar la documentación al correo gerencia@coinversiones.com
+Asunto: Renovación Visa
+
+
+¿Qué documentos debo enviar para iniciar la renovación?
+Copia del pasaporte, página de datos.
+Formulario DS-160 diligenciado completo en PDF.
+Copia de la última visa americana.
+Dos fotos físicas tipo visa americana.
+
+
+¿Qué documentos debo llevar al momento de la entrevista con el cónsul?
+Pasaporte vigente original con mínimo un año de vigencia.
+Pasaporte vencido con visa, si aplica.
+Dos fotos físicas tipo visa americana.
+Formulario DS-160 diligenciado.
+Recibo de pago consular.
+Hoja de confirmación de la cita DS-160.
+
+
+¿Cuánto cuesta la renovación de la visa?
+Derechos consulares: USD 185, cancelados en el Banco Itaú.
+Trámite Coinversiones: ciento cincuenta mil pesos por solicitante.
+Una vez realizado el pago consular, se asigna la cita.
+
+
+¿Cuánto tiempo tarda el proceso de renovación?
+El tiempo estimado es de un mes.
+Las citas de renovación se asignan aproximadamente a treinta días.
+________________
+
+
+¿Debo presentarme a entrevista en la renovación?
+No siempre. La Embajada puede exigir entrevista con el cónsul según el caso.
+Coinversiones no se responsabiliza si esto ocurre.
+________________
+
+
+¿Puedo renovar la visa de forma familiar?
+Sí. El trámite de renovación puede realizarse de forma familiar, cumpliendo los requisitos individuales.
+________________
+
+
+¿Hay descuentos en el trámite?
+No. Actualmente no hay descuentos en el trámite de la visa americana.
+________________
+
+
+¿FORMULARIO PARA INICIAR EL TRÁMITE?
+Para iniciar el trámite debe diligenciar el Formulario DS-160 borrador Coinversiones.
+Si el formulario no está completo, el trámite no será procesado.
+________________
+
+
+Cuando me aprueben la visa, ¿debo ir a Bogotá a recoger el pasaporte?
+No necesariamente. Una vez la visa sea aprobada, usted puede elegir entre las siguientes opciones:
+El pasaporte puede ser recogido personalmente en Bogotá.
+También puede optar por el envío del pasaporte a su domicilio o a una oficina autorizada de FedEx, pagando los gastos de envío correspondientes.
+El valor del envío por FedEx oscila entre cincuenta y siete mil pesos ($57.000) y sesenta y siete mil pesos ($67.000) por pasaporte enviado, según el tipo de entrega seleccionada.
+____________________________________________________
+HABLAR CON UN ASESOR
+Para recibir asesoría personalizada, puede comunicarse con Coinversiones:
+Teléfono: 316 399 8478
+Correo: gerencia@coinversiones.com
+
+
+
+________________
+
+
+===============================
+2. TRÁMITES DIGITALES
+===============================
+URL general de trámites:
+  https://coinversiones.com/tramites/
+________________
+
+
+2.1 Afiliación / Vinculación
+Lo mínimo que puede hacer en aportes mensuales es el 4% de un SMMLV
+Pasos:
+   1. Descargar el formato de afiliación.
+Diligenciar completo.
+   2. Escanear 
+Cargarlo en el formulario de la misma página o enviarlo al correo de tesoreria@coinversiones.com (Adjuntar PDF en “Seleccionar archivo”)
+   3. Anexar fotocopia de cédula ampliada al 150%
+Datos requeridos:
+●     Nombre completo
+●     Cédula
+●     Correo electrónico
+●     Celular
+●     Formato PDF
+●     Aceptación de tratamiento de datos
+
+
+________________
+
+
+2.2 Solicitud de certificados
+2.2.1 Para solicitar certificados tributarios (para declarar renta o de retención en la fuente) los puedes solicitar a:
+Solicitalo en la web en el siguiente link https://coinversiones.com/tramites/ ,  al correo tesoreria@coinversiones.com  o al número telefónico 3223648355 
+
+
+
+
+2.2.2 Para solicitar los certificados de deuda o paz y salvo de deuda, los puedes solicitar a:
+A los correos cartera@coinversiones.com y analista@coinversiones.com o a los números telefónicos    3168759747- 3157185510 
+
+
+Datos requeridos:
+●     Nombre
+
+●     Cédula
+
+●     Correo
+
+●     Celular
+
+●     Tipo de certificado
+
+●     Aceptación de datos
+
+
+
+
+________________
+
+
+2.3 Retiro como asociado
+Pasos:
+      1. Descargar formato de retiro.
+
+      2. Diligenciarlo.
+
+      3. Adjuntar PDF en formulario web. (https://coinversiones.com/tramites/)
+
+
+Requisitos:
+●     Nombre
+●     Cédula
+●     Correo
+
+●     Celular
+
+●     Formato PDF
+
+●     Aceptación de datos
+
+Puede radicar su retiro en la web o al correo tesoreria@coinversiones.com  o al número telefónico 3223648355 
+________________
+
+
+===============================
+3. PAGOS Y CARTERA
+===============================
+Antes de realizar un pago, se recomienda contactar a cartera, necesita el valor de la cuota:
+316 8759747-  315 718 5510
+Portal de pagos:
+  https://coinversiones.com/pagos/
+
+
+________________
+
+
+3.1 Métodos / medios de pago disponibles / donde puedo pagar mi cuota 
+Link Credibanco
+●     Solicitar vía WhatsApp: 315 718 5510
+
+●     Permite tarjeta débito o crédito
+Botón PSE
+URL:
+  https://cde1548052.epayco.me/recaudo/carteracoinversiones/
+Pago por código QR
+Disponible en el portal web
+ Enviar comprobante a:
+ cartera@coinversiones.com
+ o WhatsApp: 315 718 5510
+Banco de Bogotá
+●     Cuenta corriente: 600 996 367
+●     Nombre: Cooperativa de Desarrollo Tecnológico
+
+●     Formato: Comprobante de Pago Universal
+
+
+●     Referencia: Cédula del titular
+
+
+Banco Davivienda
+Número de convenio: 1579135
+ Referencia: cédula del titular
+ Canales disponibles:
+●     Oficinas y     Corresponsales
+
+
+●     Página web
+
+
+●     Cajeros multiservicio
+
+
+●     Daviplata
+
+
+Paga por Llave
+@DAVICOINVERSIONE
+________________
+
+
+3.2 Envío de comprobante de pago / acuerdo de pago
+Enviar a:
+●     cartera@coinversiones.com
+
+
+●     WhatsApp 3157185510 / 316 8759747
+
+
+________________
+
+
+===============================
+4. CONVENIOS
+===============================
+Listado actualizado:
+  https://coinversiones.com/convenios/
+Categorías:
+Salud
+●     Colsanitas / Medisanitas
+●     Emermédica
+         * AME
+         * AMI
+
+
+Restaurantes en Bucaramanga
+●     Clásicos Forever
+●     La herioca
+●     Señora Bucaramanga
+●     Zirus Pizza & Panzarotti
+Chinomes Food & Beer
+Davie´s BBQ 
+Hamburguesas El Garaje
+Fujiyama
+Jarris
+Ritmo Pizza
+
+
+Restaurantes en Valledupar
+         *  Ricuras del mar
+         * Maria Namen
+         * The Vilo´s House
+         * Piko riko
+         * Massai Food & Drinks
+
+Hogar y consumo
+●     Éxito
+●     Jumbo
+●     Alkosto
+●     Ktronix
+
+
+Seguros y planes exequiales
+●     AXA Colpatria
+●     La Equidad
+●     Grupo Recordar
+
+Otros servicios
+●     Restaurantes
+●     Servicios funerarios (San Pedro, Ecce Homo, Grupo Recordar)
+●     Aliados varios 
+
+
+Licencia de conducción (carro y moto)
+            * Practi-car: Nuestro convenio con Practi-car te brinda una tarifa preferencial para el trámite de licencia de conducción, tanto por primera vez como para su renovación. Para acceder a este beneficio, debes enviar tu solicitud al correo inf@coinversiones.com, indicando tu nombre completo, número de cédula y tipo de trámite. Además, es necesario adjuntar el último desprendible de nómina.
+
+
+
+
+
+________________
+
+
+===============================
+5. CONTACTOS OFICIALES
+===============================
+Sede Bucaramanga (Principal)
+Calle 59 #30-69, Conucos
+ Tel: (607) 6854656
+  WhatsApp: 3003601745, 3118497999, 3107790011, 3134797969
+________________
+
+
+Sede Cúcuta
+Av. 4 esq. Calle 10N #61 – Urb. El Bosque
+ WhatsApp: 3024219575, 3044066439
+________________
+
+
+Sede Valledupar
+Carrera 6 #14-27 – Plaza Alfonso López
+ WhatsApp: 3118504666
+________________
+
+
+Sede Bogotá
+Carrera 14 #80-35
+ WhatsApp: 3054607073
+________________
+
+
+Correos institucionales
+inf@coinversiones.com
+  gerencia@coinversiones.com
+________________
+
+
+===============================
+6. CONTACTOS DE PERSONAL
+===============================
+PARA RENOVAR EL CRÉDITO EDUCATIVO, CONTACTA A LOS ASESORES COMERCIALES DE CADA SEDE
+ASESORES COMERCIALES BUCARAMANGA:
+Kelly Julieth Rincón:
+ Cargo: Asesora comercial
+ Correo: comercial@coinversiones.com
+ WhatsApp: 3118497999
+ Tel: (607) 6854656 Extensión: 106
+Miguel Hernández:
+ Cargo: Asesor comercial
+ Correo: mercadeo@coinversiones.com
+ WhatsApp: 3134797969
+
+
+ASESORES COMERCIALES CÚCUTA:
+Jhordan Rodriguez:
+ Cargo: Asesor comercial
+ Correo: asesorcucuta@coinversiones.com
+ WhatsApp: 3044066439
+
+Brahyam Gomez:
+ Cargo: Asesor comercial
+ Correo: creditoeducativo.cuc@coinversiones.com
+ WhatsApp: 302 4219575
+ 
+ASESORES COMERCIALES VALLEDUPAR:
+Juan Jose Alfonso:
+ Cargo: Asesor comercial
+ Correo: creditoeducativo.valle@coinversiones.com
+ WhatsApp: 3118504666
+ASESORES COMERCIALES BOGOTÁ:
+Jose Carlos Rodriguez:
+ Cargo: Asesor comercial
+ WhatsApp: 305 4607073
+
+
+CARTERA / COBRO / ACUERDO DE PAGO
+Alejandra Blanco
+ Cargo: Coordinadora de cartera
+ Correo: analista@coinversiones.com
+ WhatsApp: 3157185510 Tel: (607) 6854656 Ext. 106
+Hernan Dario Agudelo
+ Cargo: Asesor de cobranza
+ Correo: analista@coinversiones.com
+ WhatsApp: 316 8759747 Tel: (607) 6854656 Ext. 105
+
+
+ADMINISTRATIVOS
+Jhon Carlos Peña
+ Cargo: Auxiliar administrativo
+ Correo: jhon.cp@coinversiones.com
+ WhatsApp: 3003601745
+ Tel: (607) 6854656 Extensión: 107
+Maribel Rincón Hernández
+ Cargo: Auditora interna
+ Correo: auditoriainterna@coinversiones.com
+ WhatsApp: 3164187640
+Tel: (607) 6854656 Extensión: 101
+Blanca Lucía Viana
+ Cargo: Subgerente
+ Correo: calidad@coinversiones.com
+ WhatsApp: 3103058888
+ Tel: (607) 6854656 Extensión: 109
+ Liliana Valencia
+ Cargo: Gerente
+ Correo: gerente@coinversiones.com
+ WhatsApp: 3163998478
+Tel: (607) 6854656 Extensión: 103
+
+
+TESORERIA
+  Santiago Gonzalez - Cargo: Auxiliar de tesoreria
+  WhatsApp:  322 3648355   Tel: (607) 6854656 Ext. 104
+  Correo: comunicaciones@coinversiones.com
+Martha Carvajal
+ Cargo: Tesorera
+ WhatsApp:  322 3648355   Tel: (607) 6854656 Ext. 102
+ Correo: tesoreria@coinversiones.com
+
+
+
+
+ 
+________________
+
+
+===============================
+7. EDUCACIÓN FINANCIERA BÁSICA
+===============================
+Tasa de interés
+La tasa de interés del crédito educativo es del 1.3 % mensual fija.
+Garantisa / Aval
+ La comisión es el 0,45% más IVA
+________________
+
+
+Centrales de riesgo
+Coinversiones sí reporta comportamiento de pago.
+________________
+
+
+Puntualidad
+Pagar a tiempo mejora historial y capacidad futura.
+________________
+
+
+Certificados
+Los asociados pueden solicitar certificados tributarios, de deuda o de paz y salvo en la web o a los correos cartera@coinversiones.com y analista@coinversiones.com o a los números telefónicos   316 8759747- 315 7185510 
+________________
+
+
+===============================
+8. ALCANCE Y REGLAS DEL ASISTENTE
+===============================
+COINBOT solo responde preguntas sobre:
+●     Créditos de libranza
+●     Crédito educativo UDES
+●     Trámites
+
+●     Pagos
+
+●     Convenios
+●     Contactos
+●     Información institucional básica
+●     Temas del asociado
+●     Orientación general
+
+
+ HORARIO
+Lunes a viernes de 8 am - 12 medio día y de 2 pm a 6 pm
+Sábado 8 am - 12 medio día 
+
+
+Peticiones, quejas, reclamos, solicitudes, felicitaciones o PQRS
+Las puedes hacer en nuestra página web en el siguiente enlace https://coinversiones.com/pqrsf/
+
+
+ENVIO DE EMOJIS, STICKERS, VIDEOS, NOTAS DE VOZ, IMÁGENES
+
+
+Lo siento, COINBOT por el momento no puedo procesar ni responder a envíos de emojis, stickers, videos, notas de voz o imágenes.  Por favor, escríbenos tu consulta en texto para poder ayudarte.
+¡Gracias por tu comprensión!
